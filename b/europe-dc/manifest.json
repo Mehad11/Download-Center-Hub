@@ -1,0 +1,331 @@
+{
+ "id": "europe-dc",
+ "title": "Europe Data Center Solutions",
+ "mode": "book",
+ "win": 3,
+ "langs": {
+  "en": {
+   "code": "en",
+   "name": "English",
+   "dir": "ltr",
+   "ui": {
+    "lib": "Library",
+    "pages": "Pages",
+    "zoom": "Zoom",
+    "ask": "Ask a question…",
+    "askAria": "Ask a question about this brochure",
+    "loading": "Loading",
+    "all": "All pages",
+    "close": "Close",
+    "page": "Page",
+    "tryAsking": "Try asking",
+    "none": "No close matches. Try different words.",
+    "fsExit": "Exit full screen",
+    "fs": "Full screen",
+    "prev": "Previous",
+    "next": "Next",
+    "lang": "Language",
+    "go": "Go to page",
+    "clear": "Clear search",
+    "dl": "Download brochure"
+   },
+   "sections": [
+    {
+     "id": "cover",
+     "title": "Europe Data Center Solutions",
+     "pages": [
+      0
+     ],
+     "num": ""
+    },
+    {
+     "id": "overview",
+     "title": "Overview & HV cables",
+     "pages": [
+      1,
+      2
+     ],
+     "num": "1"
+    },
+    {
+     "id": "transformers",
+     "title": "Transformers",
+     "pages": [
+      3,
+      4
+     ],
+     "num": "2"
+    },
+    {
+     "id": "busway",
+     "title": "Busway & N2XH cables",
+     "pages": [
+      5,
+      6
+     ],
+     "num": "3"
+    },
+    {
+     "id": "end",
+     "title": "Contact",
+     "pages": [
+      7
+     ],
+     "num": ""
+    }
+   ],
+   "suggest": [
+    "cables used in data centers",
+    "transformers for data centers",
+    "why choose busway"
+   ],
+   "pages": 8,
+   "zoom": true,
+   "aspect": 0.70758,
+   "pdf": "Elsewedy-Europe-Data-Center-Solutions-EN.pdf"
+  },
+  "de": {
+   "code": "de",
+   "name": "Deutsch",
+   "dir": "ltr",
+   "ui": {
+    "lib": "Bibliothek",
+    "pages": "Seiten",
+    "zoom": "Zoom",
+    "ask": "Frage stellen…",
+    "askAria": "Eine Frage zu dieser Broschüre stellen",
+    "loading": "Lädt",
+    "all": "Alle Seiten",
+    "close": "Schließen",
+    "page": "Seite",
+    "tryAsking": "Zum Beispiel fragen",
+    "none": "Keine passenden Treffer. Versuchen Sie andere Wörter.",
+    "fsExit": "Vollbild beenden",
+    "fs": "Vollbild",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "lang": "Sprache",
+    "go": "Zu Seite springen",
+    "clear": "Suche löschen",
+    "dl": "Broschüre herunterladen"
+   },
+   "sections": [
+    {
+     "id": "cover",
+     "title": "Rechenzentrumslösungen für Europa",
+     "pages": [
+      0
+     ],
+     "num": ""
+    },
+    {
+     "id": "overview",
+     "title": "Übersicht & Hochspannungskabel",
+     "pages": [
+      1,
+      2
+     ],
+     "num": "1"
+    },
+    {
+     "id": "transformers",
+     "title": "Transformatoren",
+     "pages": [
+      3,
+      4
+     ],
+     "num": "2"
+    },
+    {
+     "id": "busway",
+     "title": "Schienenverteiler & N2XH-Kabel",
+     "pages": [
+      5,
+      6
+     ],
+     "num": "3"
+    },
+    {
+     "id": "end",
+     "title": "Zertifizierungen & Kontakt",
+     "pages": [
+      7,
+      8
+     ],
+     "num": ""
+    }
+   ],
+   "suggest": [
+    "Kabel für Rechenzentren",
+    "Transformatoren für Rechenzentren",
+    "Warum Schienenverteiler"
+   ],
+   "pages": 9,
+   "zoom": true,
+   "aspect": 0.70758,
+   "pdf": "Elsewedy-Europe-Data-Center-Solutions-DE.pdf"
+  },
+  "es": {
+   "code": "es",
+   "name": "Español",
+   "dir": "ltr",
+   "ui": {
+    "lib": "Biblioteca",
+    "pages": "Páginas",
+    "zoom": "Zoom",
+    "ask": "Haz una pregunta…",
+    "askAria": "Haz una pregunta sobre este folleto",
+    "loading": "Cargando",
+    "all": "Todas las páginas",
+    "close": "Cerrar",
+    "page": "Página",
+    "tryAsking": "Prueba a preguntar",
+    "none": "Sin coincidencias cercanas. Prueba con otras palabras.",
+    "fsExit": "Salir de pantalla completa",
+    "fs": "Pantalla completa",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "lang": "Idioma",
+    "go": "Ir a la página",
+    "clear": "Borrar búsqueda",
+    "dl": "Descargar folleto"
+   },
+   "sections": [
+    {
+     "id": "cover",
+     "title": "Soluciones para centros de datos en Europa",
+     "pages": [
+      0
+     ],
+     "num": ""
+    },
+    {
+     "id": "overview",
+     "title": "Visión general y cables de alta tensión",
+     "pages": [
+      1,
+      2
+     ],
+     "num": "1"
+    },
+    {
+     "id": "transformers",
+     "title": "Transformadores",
+     "pages": [
+      3,
+      4
+     ],
+     "num": "2"
+    },
+    {
+     "id": "busway",
+     "title": "Busway y cables N2XH",
+     "pages": [
+      5,
+      6
+     ],
+     "num": "3"
+    },
+    {
+     "id": "end",
+     "title": "Certificaciones y contacto",
+     "pages": [
+      7,
+      8
+     ],
+     "num": ""
+    }
+   ],
+   "suggest": [
+    "cables para centros de datos",
+    "transformadores para centros de datos",
+    "por qué usar busway"
+   ],
+   "pages": 9,
+   "zoom": true,
+   "aspect": 0.70758,
+   "pdf": "Elsewedy-Europe-Data-Center-Solutions-ES.pdf"
+  },
+  "it": {
+   "code": "it",
+   "name": "Italiano",
+   "dir": "ltr",
+   "ui": {
+    "lib": "Libreria",
+    "pages": "Pagine",
+    "zoom": "Zoom",
+    "ask": "Fai una domanda…",
+    "askAria": "Fai una domanda su questa brochure",
+    "loading": "Caricamento",
+    "all": "Tutte le pagine",
+    "close": "Chiudi",
+    "page": "Pagina",
+    "tryAsking": "Prova a chiedere",
+    "none": "Nessun risultato vicino. Prova con altre parole.",
+    "fsExit": "Esci da schermo intero",
+    "fs": "Schermo intero",
+    "prev": "Precedente",
+    "next": "Successivo",
+    "lang": "Lingua",
+    "go": "Vai alla pagina",
+    "clear": "Cancella ricerca",
+    "dl": "Scarica la brochure"
+   },
+   "sections": [
+    {
+     "id": "cover",
+     "title": "Soluzioni data center per l’Europa",
+     "pages": [
+      0
+     ],
+     "num": ""
+    },
+    {
+     "id": "overview",
+     "title": "Panoramica e cavi ad alta tensione",
+     "pages": [
+      1,
+      2
+     ],
+     "num": "1"
+    },
+    {
+     "id": "transformers",
+     "title": "Trasformatori",
+     "pages": [
+      3,
+      4
+     ],
+     "num": "2"
+    },
+    {
+     "id": "busway",
+     "title": "Condotti sbarre e cavi N2XH",
+     "pages": [
+      5,
+      6
+     ],
+     "num": "3"
+    },
+    {
+     "id": "end",
+     "title": "Certificazioni e contatti",
+     "pages": [
+      7,
+      8
+     ],
+     "num": ""
+    }
+   ],
+   "suggest": [
+    "cavi per data center",
+    "trasformatori per data center",
+    "perché scegliere i condotti sbarre"
+   ],
+   "pages": 9,
+   "zoom": true,
+   "aspect": 0.70758,
+   "pdf": "Elsewedy-Europe-Data-Center-Solutions-IT.pdf"
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "id": "europe-ep",
+ "title": "Europe Electrical Products",
+ "mode": "single",
+ "win": 3,
+ "langs": {
+  "en": {
+   "code": "en",
+   "name": "English",
+   "dir": "ltr",
+   "ui": {
+    "lib": "Library",
+    "pages": "Pages",
+    "zoom": "Zoom",
+    "ask": "Ask a question…",
+    "askAria": "Ask a question about this brochure",
+    "loading": "Loading",
+    "all": "All pages",
+    "close": "Close",
+    "page": "Page",
+    "tryAsking": "Try asking",
+    "none": "No close matches. Try different words.",
+    "fsExit": "Exit full screen",
+    "fs": "Full screen",
+    "prev": "Previous",
+    "next": "Next",
+    "lang": "Language",
+    "go": "Go to page",
+    "clear": "Clear search",
+    "dl": "Download brochure"
+   },
+   "sections": [
+    {
+     "id": "cover",
+     "title": "Electrical Products Europe Portfolio",
+     "pages": [
+      0
+     ],
+     "num": ""
+    },
+    {
+     "id": "company",
+     "title": "Company & Europe",
+     "pages": [
+      1,
+      2,
+      3
+     ],
+     "num": "1"
+    },
+    {
+     "id": "cables",
+     "title": "Cables",
+     "pages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "num": "2"
+    },
+    {
+     "id": "transformers",
+     "title": "Transformers",
+     "pages": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ],
+     "num": "3"
+    },
+    {
+     "id": "busway",
+     "title": "Busway",
+     "pages": [
+      19,
+      20,
+      21,
+      22
+     ],
+     "num": "4"
+    },
+    {
+     "id": "emobility",
+     "title": "eMobility",
+     "pages": [
+      23,
+      24,
+      25,
+      26
+     ],
+     "num": "5"
+    },
+    {
+     "id": "sustainability",
+     "title": "Sustainability",
+     "pages": [
+      27,
+      28,
+      29,
+      30
+     ],
+     "num": "6"
+    },
+    {
+     "id": "end",
+     "title": "Contact",
+     "pages": [
+      31
+     ],
+     "num": ""
+    }
+   ],
+   "suggest": [
+    "cables for electric vehicle charging",
+    "which transformers do you make",
+    "how sustainable is Elsewedy"
+   ],
+   "pages": 32,
+   "zoom": false,
+   "aspect": 1.5,
+   "pdf": "Elsewedy-Europe-Electrical-Products.pdf"
+  }
+ }
+}
