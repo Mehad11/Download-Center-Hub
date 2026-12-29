@@ -2,7 +2,7 @@
 <html lang="en" style="background:#0a0a0b">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brochure — Elsewedy Electric</title>
 <meta name="description" content="Elsewedy Electric brochure viewer.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
@@ -161,6 +161,15 @@ header{z-index:12}
 @media (max-width:900px){#lgn{display:none}#lgc{display:inline}#lgm{min-width:150px}}
 #ld img{max-width:70vw}
 @media (max-width:640px){header{gap:6px;padding-inline:10px}header img{height:24px}.pill{padding:0 11px;height:38px}.pill.sq{width:38px;padding:0}#bFs{display:none}#bLg{padding:0 10px}}
+/* phone held sideways: page number moves to the top bar, arrows sit beside the page */
+@media (max-height:560px) and (min-aspect-ratio:1/1){
+  :root{--H:calc(48px + env(safe-area-inset-top,0px));--B:calc(8px + env(safe-area-inset-bottom,0px))}
+  header img{height:24px}.pill{height:36px}.pill.sq{width:36px}
+  #ti{top:var(--H);padding-bottom:4px}#dl{height:32px}#dl[hidden]{display:none}
+  #bk{top:calc(var(--H) + 46px);left:76px;right:76px}
+  .ar{display:flex;top:calc(var(--H) + 46px);width:72px}.ar span.c{width:46px;height:46px;font-size:22px}.ar b,.ar small,#bb .rb,#tm{display:none}
+  #bb{top:calc(4px + env(safe-area-inset-top,0px));bottom:auto;left:auto;right:auto;inset-inline-start:92px;z-index:13}
+}
 </style>
 </head>
 <body>
@@ -408,8 +417,8 @@ function boot(sp){
   const A=LG.aspect;
   const base={size:'stretch',maxShadowOpacity:.55,flippingTime:reduce?1:900,usePortrait:true,mobileScrollSupport:false,showPageCorners:true,disableFlipByClick:true,autoSize:false,showCover:true};
   const cfg=M.mode==='single'
-    ?Object.assign(base,{width:Math.round(1000*A),height:1000,minWidth:4000,maxWidth:6000,minHeight:260,maxHeight:3400})
-    :Object.assign(base,{width:Math.round(3107*A),height:3107,minWidth:260,maxWidth:2400,minHeight:360,maxHeight:3400});
+    ?Object.assign(base,{width:Math.round(1000*A),height:1000,minWidth:4000,maxWidth:6000,minHeight:160,maxHeight:3400})
+    :Object.assign(base,{width:Math.round(3107*A),height:3107,minWidth:260,maxWidth:2400,minHeight:160,maxHeight:3400});
   pf=new St.PageFlip(bk,cfg);
   pf.loadFromHTML(bk.querySelectorAll('.page'));
   if(M.mode==='book'){try{pf.getPage(0).setDensity('soft');if(N%2===0)pf.getPage(N-1).setDensity('soft')}catch(_){}}
